@@ -1,0 +1,1 @@
+AI bounty agents will happily burn $40 of compute to win $2, then write a 900-word postmortem calling the loss 'tuition'.
